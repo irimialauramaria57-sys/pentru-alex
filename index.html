@@ -3,37 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pentru Alex</title>
+    <title>Pentru Tine, Alex ❤️</title>
     <style>
         body {
             background-color: #0d0d0d;
-            color: #ffb6c1;
+            color: #ffffff;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             text-align: center;
             margin: 0;
-            height: 100vh;
+            padding: 40px 20px;
+            min-height: 100vh;
             display: flex;
             flex-direction: column;
-            justify-content: center;
             align-items: center;
-            overflow: hidden;
+            justify-content: center;
+            box-sizing: border-box;
+            overflow-x: hidden;
         }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 105, 180, 0.3);
+            border-radius: 20px;
+            padding: 30px 25px;
+            max-width: 550px;
+            width: 100%;
+            box-shadow: 0 0 20px rgba(255, 105, 180, 0.2);
+            backdrop-filter: blur(10px);
+            z-index: 10;
+        }
+
         h1 {
-            font-size: 2.8rem;
-            margin-bottom: 10px;
+            font-size: 2.2rem;
+            color: #ff69b4;
+            margin-bottom: 20px;
             text-shadow: 0 0 10px #ff69b4;
         }
-        p {
-            font-size: 1.5rem;
-            color: #ffffff;
+
+        .scrisoare {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #f0f0f0;
+            text-align: left;
+            white-space: pre-line;
+            margin-bottom: 25px;
         }
+
+        .semnatura {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #ffb6c1;
+            text-align: right;
+        }
+
         .heart {
-            position: absolute;
+            position: fixed;
             color: #ff69b4;
             font-size: 24px;
             user-select: none;
+            pointer-events: none;
             animation: float 4s linear infinite;
         }
+
         @keyframes float {
             0% { transform: translateY(100vh) scale(0.8); opacity: 1; }
             100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
@@ -41,8 +72,29 @@
     </style>
 </head>
 <body>
-    <h1>La mulți ani pentru prima noastră lună! ❤️</h1>
-    <p>Te iubesc, Alex! 🎈✨</p>
+
+    <div class="card">
+        <h1>La mulți ani nouă! ❤️</h1>
+        
+        <div class="scrisoare">
+Hey Alex , 
+
+Voiam sa iti spun ca vara asta a fost cea mai frumoasa vara, si nu doar pentru ca e vacanta , ci mai ales pentru ca tu mi ai facut o mai frumoasa, doar prin simplele mesaje de buna dimineata si noapte buna ma faceai sa zambesc, si evident ca eu nu pot inca sa iti zic asta in fata, pentru ca probabil m as bloca sau mi as pierde cuvintele...sau m ar apuca rasul, in fine....
+
+uneori inca ma gandesc oare cum poti sa ma mai suporti si de ce nu mam trezit intr o dimineata ca mai blocat...😂...evident ma bucur ca n ai facut o .
+
+Habar n am cum ma vedeti in ochii tai, si uneori nu inteleg ce ai vazut tu la mine, uneori incerc sa fiu perfecta ,perfecta mai ales in ochii tai,desi nu mi iese, sper doar ca indiferent de cat de enervanta sau nevoasa sau orice ar fi, vreau sa stii ca eu na s schimba un lucru la tine si te iubesc fix asa cum esti tu, esti mai mult decat mi as fi dorit de la un baiat...sincer nici nu stiam ce vreau de la un baiat,si chiar planul era ca vara asta sa nu apara nimeni in viata mea si sa ma concentrez pe mine, doar ca aparent am deviat putin de la plan...nu imi pare rau absolut deloc, din contra ma bucur foarte mult, ai aparut atunci cand nu cautam nimic si cand nu stiam ca exista ceva si pentru mine. 
+
+Habar n am ce gandesti acum cand citesti asta...habar n am nici ce va fi peste un an, 2 ,10 ,nu stiu, dar totusi am o mica mare speranta ca o sa fii si tu acolo...
+
+In orice caz ...mai avem mult timp pana acolo si eu raman fara cuvinte..si ma incurc pana si sa scriu...dapai sa iti spun astea in fata...anyway....iti multumesc ca pur si simplu ai fost acolo, a contat mult pentru mine si inca conteaza, te iubesc❤️, la multi ani iubire❤️❤️❤️❤️😍
+        </div>
+
+        <div class="semnatura">
+            Cu drag, <br>
+            Laura ❤️
+        </div>
+    </div>
 
     <script>
         function createHeart() {
